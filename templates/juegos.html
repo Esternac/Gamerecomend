@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juegos Populares - Gamerecom</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- TU CSS (pégalo en un archivo style.css o aquí directamente) -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- O si prefieres CSS inline, quita el link de arriba y pega el CSS en <style> -->
+</head>
+
+<body>
+  <!-- NAVEGACIÓN -->
+  <nav>
+    <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+    <a href="juegos.html" class="active"><i class="fas fa-gamepad"></i> Juegos</a>
+    <a href="#"><i class="fas fa-user"></i> Login</a>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <h1><i class="fas fa-trophy"></i> Juegos Populares</h1>
+    
+    <!-- CAMBIÉ ID por CLASS para evitar duplicados -->
+    <div class="tab-content active">
+      <div class="menu-container">
+        
+        <div class="game">
+          <img src="counterst.jpg" alt="Counter Strike 2">
+          <h3>Counter Strike 2</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="wherewinds.jpg" alt="Where Winds Meet">
+          <h3>Where Winds Meet</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="carrera.jpg" alt="Asphalt Legends">
+          <h3>Asphalt Legends</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="resident.jpg" alt="Resident Evil">
+          <h3>Resident Evil</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="repo.jpg" alt="Repo">
+          <h3>Repo</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="eldenring.jpg" alt="Elden Ring">
+          <h3>Elden Ring</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="ciberpunk.jpg" alt="Cyberpunk">
+          <h3>Cyberpunk</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+        <div class="game">
+          <img src="ittake.jpg" alt="ittake">
+          <h3>It Take Two</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+          <div class="game">
+          <img src="aegis.jpg" alt="aegis">
+          <h3>Aegis</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+         <div class="game">
+          <img src="callofd.jpg" alt="callofd">
+          <h3>Call of Duty</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+          <div class="game">
+          <img src="Deadspace.jpg" alt="Deadspace">
+          <h3>Dead Space</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+
+          <div class="game">
+          <img src="Kimetsu.jpg" alt="Kimetsu">
+          <h3>Kimetsu no Yaiba</h3>
+          <a href="#" class="btn-card">Leer más</a>
+        </div>
+      </div>
+    </div>
+  </main>
+<!-- Al final de cada página, antes de </body> -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Obtener la página actual
+    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    
+    // Remover clase active de todos los links
+    document.querySelectorAll('nav a').forEach(link => {
+        link.classList.remove('active');
+    });
+    
+    // Agregar clase active al link correcto
+    document.querySelectorAll('nav a').forEach(link => {
+        if (link.getAttribute('href') === currentPage) {
+            link.classList.add('active');
+        }
+    });
+});
+</script>
+
+</body>
+</html>

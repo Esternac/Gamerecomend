@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar contraseña</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="login-container">
+
+  <div class="login-card">
+
+    <div class="login-header">
+      <i class="fa-solid fa-key"></i>
+      <h1>Recuperar contraseña</h1>
+      <p>Ingresa tu correo y tu nueva contraseña</p>
+    </div>
+
+    <form class="login-form" method="POST">
+
+      <!-- CORREO -->
+      <div class="input-group">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" name="correo" placeholder="Correo electrónico" required>
+      </div>
+
+      <!-- NUEVA CONTRASEÑA -->
+      <div class="input-group">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" name="password" placeholder="Nueva contraseña" required>
+      </div>
+
+      <!-- BOTÓN -->
+      <button type="submit" class="btn-card">
+        <i class="fa-solid fa-rotate"></i> Cambiar contraseña
+      </button>
+
+    </form>
+
+    <!-- LINKS -->
+    <div class="login-links">
+      <a href="login.html" class="link-btn">
+        <i class="fa-solid fa-arrow-left"></i> Volver al login
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
